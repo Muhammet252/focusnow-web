@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080908">
+  <meta name="description" content="FocusNow ile dikkatini topla, görevlerini tamamla ve zamanını daha verimli kullan. Pomodoro tabanlı odaklanma deneyimi.">
+  <title>FocusNow — Odağını Keşfet</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
+  <div class="noise"></div>
+
+  <header class="navbar">
+    <a href="#" class="brand">
+      <span class="brand-symbol">F</span>
+      <span>Focus<span class="brand-highlight">Now</span></span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#features">Özellikler</a>
+      <a href="#how-it-works">Nasıl Çalışır?</a>
+      <a href="#about">Hakkımızda</a>
+    </nav>
+
+    <a href="#download" class="nav-button">
+      Uygulamayı Keşfet <span>↗</span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Menüyü aç">☰</button>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-content reveal">
+        <div class="eyebrow">
+          <span class="live-dot"></span>
+          DAHA AZ DAĞINIKLIK. DAHA ÇOK ODAK.
+        </div>
+
+        <h1>
+          Zamanını yönet.<br>
+          <span>Potansiyelini keşfet.</span>
+        </h1>
+
+        <p class="hero-description">
+          Büyük hedeflere ulaşmak, küçük ve odaklanmış adımlarla başlar.
+          FocusNow ile görevlerini planla, dikkatini topla ve ilerlemeni takip et.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#features" class="primary-button">
+            FocusNow'u Keşfet <span>↗</span>
+          </a>
+          <a href="#how-it-works" class="secondary-button">
+            Nasıl çalışır? <span>↓</span>
+          </a>
+        </div>
+
+        <div class="hero-note">
+          <span class="note-check">✓</span>
+          <span>Odaklanmak için ihtiyacın olan her şey, tek bir yerde.</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="visual-orbit orbit-one"></div>
+        <div class="visual-orbit orbit-two"></div>
+
+        <div class="floating-label label-top">
+          <span class="mini-icon">✦</span>
+          <div>
+            <strong>Odak zamanı</strong>
+            <small>Kontrol sende.</small>
+          </div>
+        </div>
+
+        <div class="app-preview">
+          <div class="preview-top">
+            <div class="preview-brand">
+              <span class="preview-logo">F</span>
+              <span>FocusNow</span>
+            </div>
+            <span class="preview-menu">•••</span>
+          </div>
+
+          <div class="preview-greeting">
+            <small>BUGÜNÜN HEDEFİ</small>
+            <h3>Şimdi odaklan.</h3>
+            <p>Küçük adımlar, büyük sonuçlar.</p>
+          </div>
+
+          <div class="timer-card">
+            <div class="timer-heading">
+              <span class="timer-status-dot"></span>
+              ODAK OTURUMU
+            </div>
+
+            <div class="timer-ring">
+              <div class="timer-inner">
+                <strong id="timer">25:00</strong>
+                <span>ODAKLANMA ZAMANI</span>
+              </div>
+            </div>
+
+            <div class="timer-controls">
+              <span>↺</span>
+              <span class="play-button">▶</span>
+              <span>Ⅱ</span>
+            </div>
+
+            <div class="timer-caption">Dikkatini tek bir şeye ver.</div>
+          </div>
+
+          <div class="preview-bottom">
+            <div class="preview-stat">
+              <span>✦</span>
+              <div>
+                <strong>Odaklan</strong>
+                <small>Hedefine yaklaş</small>
+              </div>
+            </div>
+            <div class="preview-stat-value">01 <small>/ 04</small></div>
+          </div>
+        </div>
+
+        <div class="floating-label label-bottom">
+          <span class="success-icon">✓</span>
+          <div>
+            <strong>İlerleme kaydediliyor</strong>
+            <small>Her seans bir adım.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticker">
+      <div class="ticker-track">
+        <span>ODAKLAN</span><i>✳</i>
+        <span>PLANLA</span><i>✳</i>
+        <span>TAMAMLA</span><i>✳</i>
+        <span>GELİŞ</span><i>✳</i>
+        <span>ODAKLAN</span><i>✳</i>
+        <span>PLANLA</span><i>✳</i>
+        <span>TAMAMLA</span><i>✳</i>
+        <span>GELİŞ</span><i>✳</i>
+      </div>
+    </section>
+
+    <section class="section features-section" id="features">
+      <div class="section-heading reveal">
+        <div class="eyebrow">DAHA VERİMLİ BİR GÜN</div>
+        <h2>Odaklanmanın yeni<br><span>bir yolu var.</span></h2>
+        <p>Dağınık düşünceleri düzene, hedeflerini tamamlanmış görevlere dönüştür.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card feature-large reveal">
+          <div class="feature-top">
+            <span class="feature-icon">◷</span>
+            <span class="feature-number">01 / TIMER</span>
+          </div>
+          <div class="feature-illustration timer-illustration">
+            <div class="illustration-ring">
+              <span>25:00</span>
+            </div>
+            <span class="orbit-dot"></span>
+          </div>
+          <h3>Odaklanma zamanlayıcısı</h3>
+          <p>Pomodoro tekniğiyle çalışma ve mola sürelerini düzenle. Her oturumda dikkatini tek bir hedefe yönlendir.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="feature-top">
+            <span class="feature-icon">✓</span>
+            <span class="feature-number">02 / TASKS</span>
+          </div>
+          <div class="task-illustration">
+            <div class="fake-task done"><span>✓</span> Günlük planı hazırla</div>
+            <div class="fake-task"><span></span> Önemli görevleri tamamla</div>
+            <div class="fake-task"><span></span> Yeni hedefini belirle</div>
+          </div>
+          <h3>Görevlerini düzenle</h3>
+          <p>Yapılacaklarını tek bir yerde topla. Önceliklerini belirle ve tamamladığın görevleri takip et.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="feature-top">
+            <span class="feature-icon">↗</span>
+            <span class="feature-number">03 / PROGRESS</span>
+          </div>
+          <div class="progress-illustration">
+            <div class="progress-bars">
+              <span style="height: 38%"></span>
+              <span style="height: 62%"></span>
+              <span style="height: 48%"></span>
+              <span style="height: 82%"></span>
+              <span style="height: 68%"></span>
+              <span style="height: 100%"></span>
+              <span style="height: 76%"></span>
+            </div>
+            <div class="progress-caption"><strong>İlerlemeni gör.</strong><small>Her gün biraz daha iyi.</small></div>
+          </div>
+          <h3>Gelişimini takip et</h3>
+          <p>Odaklanma istatistiklerini incele. Zaman içindeki ilerlemeni gör ve motivasyonunu koru.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="feature-top">
+            <span class="feature-icon">◉</span>
+            <span class="feature-number">04 / ROUTINE</span>
+          </div>
+          <div class="routine-illustration">
+            <div class="routine-circle">FOCUS<br><strong>MODE</strong></div>
+            <span class="routine-spark spark-one">✳</span>
+            <span class="routine-spark spark-two">✦</span>
+          </div>
+          <h3>Kendi ritmini oluştur</h3>
+          <p>Odak ve mola döngülerini kullanarak sana uygun, sürdürülebilir bir çalışma düzeni oluştur.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="how-section" id="how-it-works">
+      <div class="how-inner">
+        <div class="how-copy reveal">
+          <div class="eyebrow">BAŞLAMAK ÇOK KOLAY</div>
+          <h2>Bir hedef belirle.<br><span>Gerisini FocusNow'a bırak.</span></h2>
+          <p>Verimli bir gün için karmaşık sistemlere ihtiyacın yok. Basit bir plan ve biraz odaklanma yeterli.</p>
+          <a href="#download" class="text-link">FocusNow'u keşfet <span>↗</span></a>
+        </div>
+
+        <div class="steps">
+          <div class="step reveal">
+            <div class="step-number">01</div>
+            <div>
+              <h3>Görevini seç</h3>
+              <p>Öncelikli işini belirle ve neye odaklanacağını netleştir.</p>
+            </div>
+          </div>
+
+          <div class="step reveal">
+            <div class="step-number">02</div>
+            <div>
+              <h3>Zamanlayıcıyı başlat</h3>
+              <p>Odak seansına başla. Belirlediğin süre boyunca dikkatini koru.</p>
+            </div>
+          </div>
+
+          <div class="step reveal">
+            <div class="step-number">03</div>
+            <div>
+              <h3>İlerlemeni takip et</h3>
+              <p>Görevlerini tamamla, molanı ver ve gelişimini gör.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section reveal" id="about">
+      <div class="quote-mark">“</div>
+      <p>Verimlilik, daha fazlasını yapmak değil; <span>önemli olana odaklanmaktır.</span></p>
+      <div class="quote-line"></div>
+      <small>FOCUSNOW FELSEFESİ</small>
+    </section>
+
+    <section class="download-section" id="download">
+      <div class="download-glow"></div>
+      <div class="download-content reveal">
+        <div class="eyebrow"><span class="live-dot"></span> YENİ BİR BAŞLANGIÇ</div>
+        <h2>Bugün odağını<br><span>geri kazan.</span></h2>
+        <p>Hedeflerini belirle. Zamanını yönet. Her gün bir adım ileri git.</p>
+        <a href="mailto:arc.interactive.support@gmail.com" class="primary-button">
+          Bizimle iletişime geç <span>↗</span>
+        </a>
+        <small>Google Play yayını hazır olduğunda indirme bağlantısı burada yer alacak.</small>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a href="#" class="brand">
+      <span class="brand-symbol">F</span>
+      <span>Focus<span class="brand-highlight">Now</span></span>
+    </a>
+
+    <p>Odağını keşfet. Potansiyelini gerçekleştir.</p>
+
+    <div class="footer-links">
+      <a href="privacy.html">Gizlilik Politikası</a>
+      <a href="mailto:arc.interactive.support@gmail.com">İletişim</a>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 FocusNow. Tüm hakları saklıdır.</span>
+      <span>Developed by <strong>Arc Interactive</strong></span>
+    </div>
+  </footer>
+
+  <script>
+    // Animasyonlu tanıtım zamanlayıcısı
+    let remaining = 25 * 60;
+    const timerElement = document.getElementById("timer");
+
+    setInterval(() => {
+      remaining--;
+      if (remaining < 0) remaining = 25 * 60;
+
+      const minutes = Math.floor(remaining / 60);
+      const seconds = remaining % 60;
+
+      timerElement.textContent =
+        String(minutes).padStart(2, "0") + ":" +
+        String(seconds).padStart(2, "0");
+    }, 1000);
+
+    // Sayfa kaydırıldıkça içerikleri göster
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll(".reveal").forEach(element => {
+      revealObserver.observe(element);
+    });
+
+    // Mobil menü
+    const menuButton = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    menuButton.addEventListener("click", () => {
+      navLinks.classList.toggle("nav-open");
+    });
+
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("nav-open");
+      });
+    });
+  </script>
+
+</body>
+</html>
